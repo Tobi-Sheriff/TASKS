@@ -1,0 +1,22 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom "Directive" without Angular</title>
+</head>
+
+<body>
+  <div id="numbers-list">
+    <ul>
+      <li data-for="numbers, $item % 2 != 0">
+        <div>Item: <strong>{{ $item }}</strong></div> 
+        <div>Item Squared: <strong>{{ $item * $item }}</strong></div>
+      </li>
+    </ul>
+  </div>
+
+  <script src="./dist/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const example_class_1 = require("./example-class");
+const carInstance = new example_class_1.Car('Tesla');
+const carInstance1 = new example_class_1.Car();
+console.log(carInstance.name);
+carInstance1.addBodyPart('wheel');
+carInstance.addBodyPart('door');
+console.log(carInstance1);
+console.log(carInstance);

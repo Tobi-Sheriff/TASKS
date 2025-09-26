@@ -1,0 +1,24 @@
+{
+  "name": "dependency-injection",
+  "version": "1.0.0",
+  "description": "A custom dependency injection system like Angular's Injectable",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/main.js"
+  },
+  "keywords": [
+    "dependency-injection",
+    "typescript",
+    "angular-style"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "reflect-metadata": "^0.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.18",
+    "typescript": "^5.0.0"
+  }
+}
